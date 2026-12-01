@@ -1,22 +1,25 @@
-# Bioinformatics & Data Analysis Practice
+# 👋 Hi, I'm Yining Wang.
+> 五年制 Anesthesiology student | 麻醉临床 + 真实世界研究 + 计算生物信息
+> 研究方向：老年术后谵妄(POD)、围术期神经炎症、麻醉药物脑保护、临床预测模型
 
-本仓库记录了个人在生物信息学与数据科学方向的基础实操代码。内容主要涵盖 Python 数据处理、统计学检验及 GEO 表达谱数据的预处理。
+## 🎯 Research Project
+**基于神经炎症标志物的老年术后谵妄递进式多队列验证研究**
+1. GEO 多组学挖掘 + 靶点预测（R / WGCNA / clusterProfiler）
+2. MIMIC-IV 真实世界队列：因果推断PSM/IPTW、POD预测模型、Streamlit网页工具（Python）
+3. 本院回顾性临床队列：本土人群外部验证（R，回顾性病历二次分析）
 
-## 🛠️ 技能实践 (Practiced Skills)
+## 🛠️ Skills
+- Python：Pandas, NumPy, Scikit-learn, Streamlit
+- R：tidyverse, MatchIt, tableone, pROC, WGCNA
+- 数据库：MIMIC-IV、GEO
+- 方向：临床队列、因果推断、生信挖掘、临床预测模型
 
-*   **Data Wrangling (Pandas)**: 实现表格数据的读取、清洗、切片及分组统计；使用 Pandas 处理基础临床/实验数据。
-*   **Statistics & Visualization**: 使用 `SciPy` 进行卡方检验 (Chi-square test)，并结合 `Matplotlib` / `Seaborn` 绘制数据分布图。
-*   **Bioinformatics Preprocessing**: 针对 GEO 数据库表达矩阵进行 Log2 转换与标准化处理；完成基因均值的计算与表达量排序。
+## 📂 Repositories
+- `pod-geo-wgcna`：GEO多组学、WGCNA、富集分析（R）
+- `pod-mimic-causal`：MIMIC-IV队列、PSM/IPTW、预测模型（Python）
+- `pod-hospital-validation`：本院回顾性队列外部验证（R）
+- `python-learning-notes`：Python基础学习打卡
+  
 
-## 📂 仓库结构 (Contents)
-
-*   包含日常基础语法练习、数据字典整理以及核心的数据分析流程代码（详见 `.ipynb` 文件）。
-
-## ⚙️ 运行环境 (Environment)
-
-*   **Language**: Python 3
-*   **Libraries**: `pandas`, `numpy`, `scipy`, `matplotlib`, `seaborn`
-*   **Environment**: Jupyter Notebook
-
----
-*注：本仓库为阶段性基础练习记录，后续将逐步更新完整的分析流程（如差异表达分析、富集分析等）。*
+## 📌 说明
+所有代码为可复现研究脚本，用于围术期认知障碍转化研究，深耕围术期脑损伤与麻醉保护。
